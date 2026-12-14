@@ -46,7 +46,7 @@ GEM
       minitest (~> 5.12)
     multi_xml (0.9.1)
       bigdecimal (>= 3.1, < 5)
-    net-http (0.10.0)
+    net-http (0.11.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-http-persistent (4.0.8)
