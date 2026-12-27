@@ -73,7 +73,7 @@ GEM
     rack (3.2.9)
     rainbow (3.1.1)
     rake (13.4.2)
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.0)
     rexml (3.5.3)
     rotp (6.4.0)
     rubocop (1.93.0)
@@ -92,7 +92,7 @@ GEM
       parser (>= 3.3.7.2)
       prism (>= 1.7)
       racc
-    rubocop-minitest (0.41.0)
+    rubocop-minitest (0.42.0)
       lint_roller (~> 1.1)
       rubocop (>= 1.89.0, < 2.0)
       rubocop-ast (>= 1.38.0, < 2.0)
