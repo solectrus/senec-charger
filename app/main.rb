@@ -12,7 +12,7 @@ puts 'SENEC charger for SOLECTRUS, ' \
        "Version #{AppVersion.current || '<unknown>'}, " \
        "built at #{ENV.fetch('BUILDTIME', '<unknown>')}"
 puts 'https://github.com/solectrus/senec-charger'
-puts 'Copyright (c) 2023-2026 Georg Ledermann, released under the MIT License'
+puts 'Copyright (c) 2023-2027 Georg Ledermann, released under the MIT License'
 puts "\n"
 
 config = Config.from_env
